@@ -10,6 +10,10 @@ import ProductListB4 from "../components/ProductListB4";
 import BlogLayout from "../components/BlogLayout";
 import PostDetail from "../components/PostDetail";
 import Posts from "../components/Posts";
+import Header from "../components/Header";
+import NotFound from "../pages/NotFound";
+import Login from "../pages/Login";
+import Register from "../pages/Register";
 
 export const routers = createBrowserRouter([
   { path: "/", element: <Home /> },
@@ -36,4 +40,16 @@ export const routers = createBrowserRouter([
       { path: "posts/:id", element: <PostDetail /> },
     ],
   },
+
+  // bai 6
+  { path: "/bai6/home", element: <Header /> },
+  { path: "/bai6/product", element: <Header /> },
+  { path: "/bai6/detail", element: <Header /> },
+
+  // bai 7
+  { path: "*", element: <NotFound /> },
+
+  // bai 8
+  { path: "/login", element: <Login /> },
+  { path: "/register", element: <Register /> },
 ]);
